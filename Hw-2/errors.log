@@ -1,0 +1,17 @@
+[2026-02-23T04:24:47.812244700] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:17:16.926544700] EXCEPTION: "9780134685991" - DuplicateISBNException: Duplicate ISBN found in catalog: 9780134685991
+[2026-02-23T06:19:27.739338400] EXCEPTION: "9780134685991" - DuplicateISBNException: Duplicate ISBN found in catalog: 9780134685991
+[2026-02-23T06:27:40.484631500] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:35:32.952184900] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:35:32.975850300] INVALID LINE: "Wrong ISBN Book:Test:97801346859AB:3" - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T06:42:53.866790300] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:42:53.895438500] INVALID LINE: "Wrong ISBN Book:Test:97801346859AB:3" - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T06:42:53.902924700] INVALID LINE: "Wrong Copies Book:Test:9780134685999:-2" - MalformedBookEntryException: Copies must be > 0.
+[2026-02-23T06:46:23.247863600] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:46:23.273195500] INVALID LINE: "Wrong ISBN Book:Test:97801346859AB:3" - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T06:46:23.274200600] INVALID LINE: "Wrong Copies Book:Test:9780134685999:-2" - MalformedBookEntryException: Copies must be > 0.
+[2026-02-23T06:46:23.274200600] INVALID OP: "123" - InvalidISBNException: ISBN must be exactly 13 digits.
+[2026-02-23T06:53:42.621422400] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.
+[2026-02-23T06:53:42.652294900] INVALID LINE: "Wrong ISBN Book:Test:97801346859AB:3" - InvalidISBNException: ISBN must be 13 digits.
+[2026-02-23T06:53:42.653325700] INVALID LINE: "Wrong Copies Book:Test:9780134685999:-2" - MalformedBookEntryException: Copies must be > 0.
+[2026-02-23T07:02:49.144592600] INVALID LINE: "Bad Book::9780134685991:4" - MalformedBookEntryException: Author is empty.

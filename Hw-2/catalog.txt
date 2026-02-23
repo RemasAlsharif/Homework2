@@ -1,0 +1,6 @@
+Clean Code:Robert Martin:9780132350884:2
+Design Patterns:Erich Gamma:9780201633610:3
+Effective Java:Joshua Bloch:9780134685991:4
+Refactoring:Martin Fowler:9780201485677:5
+
+Bad Book::9780134685991:4
